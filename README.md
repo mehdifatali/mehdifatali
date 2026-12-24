@@ -21,7 +21,7 @@
   <a href="https://www.instagram.com/mehdifatalii/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="29" alt="instagram logo" />
   </a>
-  <a href="https://app.hackthebox.com/profile/SENIN-HTB-ID" target="_blank">
+  <a href="https://academy.hackthebox.com/app/dashboard" target="_blank">
     <img src="https://img.shields.io/static/v1?message=HackTheBox&logo=hackthebox&label=&color=9FEF00&logoColor=black&labelColor=&style=for-the-badge" height="29" alt="hackthebox logo" />
   </a>
 </div>
