@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&height=109&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&color=gradient" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B192C,100:1E3E62&height=120&section=header&text=mehdi@kali:~$&fontSize=55&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling" />
 </div>
 
 <br>
 
 <div align="center">
   <!-- Şəkli repo-ya yüklədikdən sonra banner.jpg adını öz faylının adına uyğun dəyiş -->
-  <img width="100%" src="./banner.png" alt="Mehdi Fataliyev Banner" />
+  <img width="" src="./banner.png" alt="Mehdi Fataliyev Banner" />
 </div>
 
 <br>
