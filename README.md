@@ -69,3 +69,12 @@ Building practical cybersecurity skills and working towards becoming a SOC Analy
 ---
 
 ### 🔥 My Stats
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mehdifatali&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=48C9B0&icon_color=48C9B0&text_color=E6EDF3" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdifatali&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=48C9B0&text_color=E6EDF3" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=mehdifatali&theme=tokyonight&hide_border=true&background=0D1117&ring=48C9B0&fire=48C9B0&currStreakLabel=48C9B0" alt="GitHub Streak" />
+</div>
