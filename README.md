@@ -6,7 +6,7 @@
 
 <div align="center">
   <!-- Şəkli repo-ya yüklədikdən sonra banner.jpg adını öz faylının adına uyğun dəyiş -->
-  <img width="" src="./bannerr.png" alt="Mehdi Fataliyev Banner" />
+  <img width="75%" src="./bannerr.png" alt="Mehdi Fataliyev Banner" />
 </div>
 
 <br>
