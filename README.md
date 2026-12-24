@@ -41,7 +41,8 @@ I started learning cybersecurity at 15 and develop my skills through self-study,
 ### 🛠️ Skills & Tools
 - **OS:** Linux, Kali Linux, Windows
 - **Networking:** TCP/IP, DNS, DHCP, HTTP/HTTPS
-- **Tools:** Nmap, Wireshark
+- **Tools:** Nmap, Wireshark, BurpSuite, John the Ripper, Metasploit
+- **Web Security:** OWASP Top 10
 - **Programming:** Python, SQL
 - **Platforms:** TryHackMe, Hack The Box
 
@@ -64,8 +65,15 @@ Building practical cybersecurity skills and working towards becoming a SOC Analy
   <img src="https://skillicons.dev/icons?i=linux,py,github" height="48" alt="tech stack" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/redhat/EE0000" height="48" alt="redhat logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" height="48" alt="kali linux logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/metasploit/2596CD" height="48" alt="metasploit logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" height="48" alt="wireshark logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/elastic/005571" height="48" alt="elastic stack logo" />
 </div>
-
 ---
 
 ### 🔥 My Stats
